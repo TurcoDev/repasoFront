@@ -1,0 +1,50 @@
+p {
+  box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+}
+
+.frame {
+  border: 2px dotted red;
+  border-radius: 50px;
+  padding: 10px;
+  background-color: lightblue;
+}
+
+#parag{
+  font-size: 20px;
+  color: darkblue;
+  text-align: center;
+  margin: 20px;
+  transition: all 1s ease;
+  animation: example 2s infinite alternate;
+}
+
+#parag:hover {
+  color: darkred;
+  font-weight: bold;
+  opacity: 0.5;
+  /* transform: scale(1.5) translateY(-20px) rotate(10deg); */
+}
+
+.special {
+  font-size: 30px;
+  color: green;
+  text-decoration: underline;
+  background-color: aquamarine;
+}
+
+@keyframes example {
+  from {
+    background-color: red;
+    color: white;
+  }
+  to {
+    background-color: blue;
+    color: yellow;
+  }
+}
